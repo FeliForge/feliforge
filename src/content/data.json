@@ -1,0 +1,820 @@
+{
+ "PROJECTS": [
+  {
+   "kind": "game",
+   "url": "https://resenhashenanigans.vercel.app",
+   "host": "vercel.app",
+   "tags": [
+    "HTML",
+    "JS",
+    "Lucha"
+   ],
+   "name": {
+    "es": "Resenha Shenanigans",
+    "pt": "Resenha Shenanigans",
+    "en": "Resenha Shenanigans"
+   },
+   "blurb": {
+    "es": "Juego de lucha rápido: combos, poderes y rounds caóticos.",
+    "pt": "Jogo de luta rápido: combos, poderes e rounds caóticos.",
+    "en": "A fast fighting game: combos, powers and chaotic rounds."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://pocketranch.base44.app",
+   "host": "base44.app",
+   "tags": [
+    "HTML",
+    "JS",
+    "Aventura"
+   ],
+   "name": {
+    "es": "Pocket Ranch Stories",
+    "pt": "Pocket Ranch Stories",
+    "en": "Pocket Ranch Stories"
+   },
+   "blurb": {
+    "es": "Aventura en un rancho de bolsillo: historias, exploración y personajes.",
+    "pt": "Aventura em um rancho de bolso: histórias, exploração e personagens.",
+    "en": "A pocket ranch adventure: stories, exploration and characters."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://tango-slime-siege.vercel.app/",
+   "host": "vercel.app",
+   "tags": [
+    "Three.js",
+    "Vite",
+    "TD"
+   ],
+   "name": {
+    "es": "Tango Slime Siege",
+    "pt": "Tango Slime Siege",
+    "en": "Tango Slime Siege"
+   },
+   "blurb": {
+    "es": "Tower defense: coloca torres y frena oleadas de slimes.",
+    "pt": "Tower defense: posicione torres e pare ondas de slimes.",
+    "en": "Tower defense: place towers and stop waves of slimes."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://unregaloamihermano-umber.vercel.app/",
+   "host": "vercel.app",
+   "tags": [
+    "JS",
+    "Racing"
+   ],
+   "name": {
+    "es": "Santi Kart",
+    "pt": "Santi Kart",
+    "en": "Santi Kart"
+   },
+   "blurb": {
+    "es": "Carreras arcade: derrapes, ítems y vueltas contra el reloj.",
+    "pt": "Corridas arcade: derrapagens, itens e voltas contra o relógio.",
+    "en": "Arcade racing: drifts, items and laps against the clock."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://14yearoldcoding.neocities.org/",
+   "host": "neocities.org",
+   "tags": [
+    "HTML",
+    "JS",
+    "Arcade"
+   ],
+   "name": {
+    "es": "Supra Meirro",
+    "pt": "Supra Meirro",
+    "en": "Supra Meirro"
+   },
+   "blurb": {
+    "es": "Arcade de plataformas clásico. Primeros niveles publicados en Neocities.",
+    "pt": "Arcade de plataformas clássico. Primeiros níveis publicados no Neocities.",
+    "en": "Classic platform arcade. Early levels published on Neocities."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://the6warriors.netlify.app/",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "JS",
+    "Survival"
+   ],
+   "name": {
+    "es": "The 6 Warriors",
+    "pt": "The 6 Warriors",
+    "en": "The 6 Warriors"
+   },
+   "blurb": {
+    "es": "Supervivencia con seis guerreros, oleadas, bosses, XP y habilidades.",
+    "pt": "Sobrevivência com seis guerreiros, ondas, chefes, XP e habilidades.",
+    "en": "Survival with six warriors, waves, bosses, XP and abilities."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://goofyboxies.netlify.app/",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "JS",
+    "Collector"
+   ],
+   "name": {
+    "es": "Goofy Boxes",
+    "pt": "Goofy Boxes",
+    "en": "Goofy Boxes"
+   },
+   "blurb": {
+    "es": "Abre cajas, colecciona fandoms, sube de nivel y desbloquea logros.",
+    "pt": "Abra caixas, colecione fandoms, suba de nível e desbloqueie conquistas.",
+    "en": "Open boxes, collect fandoms, level up and unlock achievements."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://customclicker4u.netlify.app/",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "JS",
+    "Idle"
+   ],
+   "name": {
+    "es": "Custom Clicker",
+    "pt": "Custom Clicker",
+    "en": "Custom Clicker"
+   },
+   "blurb": {
+    "es": "Clicker con empleados, producción pasiva y tienda de mejoras.",
+    "pt": "Clicker com funcionários, produção passiva e loja de melhorias.",
+    "en": "Clicker with staff, idle production and an upgrade shop."
+   }
+  },
+  {
+   "kind": "site",
+   "url": "https://2024tccchanel.my.canva.site/comite",
+   "host": "canva.site",
+   "tags": [
+    "Canva",
+    "Web"
+   ],
+   "name": {
+    "es": "Comitê Oficial",
+    "pt": "Comitê Oficial",
+    "en": "Official Committee"
+   },
+   "blurb": {
+    "es": "Sitio del comité escolar: información, identidad y anuncios.",
+    "pt": "Site do comitê escolar: informações, identidade e avisos.",
+    "en": "School committee site: info, identity and announcements."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://tomatosmash.netlify.app/",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "JS",
+    "Arcade"
+   ],
+   "name": {
+    "es": "Tomato Smash",
+    "pt": "Tomato Smash",
+    "en": "Tomato Smash"
+   },
+   "blurb": {
+    "es": "Arcade rápido: aplasta tomates, encadena combos, evita fallos.",
+    "pt": "Arcade rápido: esmague tomates, encadeie combos, evite erros.",
+    "en": "Fast arcade: smash tomatoes, chain combos, don't miss."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://vitalsmash.netlify.app",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "Canvas",
+    "ODS 3"
+   ],
+   "name": {
+    "es": "Vital Smash",
+    "pt": "Vital Smash",
+    "en": "Vital Smash"
+   },
+   "blurb": {
+    "es": "ODS 3 Salud: aplasta fruta fresca y evita la comida prohibida.",
+    "pt": "ODS 3 Saúde: esmague fruta fresca e evite a comida proibida.",
+    "en": "SDG 3 Health: smash fresh fruit, skip the junk food."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://vitalsmash.netlify.app",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "Canvas",
+    "Multi"
+   ],
+   "name": {
+    "es": "Vital Smash 4P",
+    "pt": "Vital Smash 4P",
+    "en": "Vital Smash 4P"
+   },
+   "blurb": {
+    "es": "Vital Smash para hasta cuatro jugadores en la misma partida.",
+    "pt": "Vital Smash para até quatro jogadores na mesma partida.",
+    "en": "Vital Smash for up to four players in one session."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://mostra9c2026.netlify.app/",
+   "host": "netlify.app",
+   "tags": [
+    "HTML",
+    "Canvas",
+    "Sports"
+   ],
+   "name": {
+    "es": "Resenha Fut 9C",
+    "pt": "Resenha Fut 9C",
+    "en": "Resenha Fut 9C"
+   },
+   "blurb": {
+    "es": "Fútbol arcade caótico: vs IA, cooperativo local e ítems locos.",
+    "pt": "Futebol arcade caótico: vs IA, cooperativo local e itens malucos.",
+    "en": "Chaotic arcade football: vs AI, local co-op and wild items."
+   }
+  },
+  {
+   "kind": "game",
+   "url": "https://feliforge.github.io/NeonBossRush/",
+   "host": "github.io",
+   "tags": [
+    "Three.js",
+    "JS",
+    "3D"
+   ],
+   "name": {
+    "es": "Neon Boss Rush",
+    "pt": "Neon Boss Rush",
+    "en": "Neon Boss Rush"
+   },
+   "blurb": {
+    "es": "Boss rush 3D con Three.js: cinco jefes, cuatro héroes y power-ups.",
+    "pt": "Boss rush 3D com Three.js: cinco chefes, quatro heróis e power-ups.",
+    "en": "3D boss rush with Three.js: five bosses, four heroes, power-ups."
+   }
+  }
+ ],
+ "SKILLS": [
+  {
+   "mod": "HTML5",
+   "level": 5,
+   "comment": {
+    "es": "estructura y semántica",
+    "pt": "estrutura e semântica",
+    "en": "structure and semantics"
+   }
+  },
+  {
+   "mod": "JavaScript",
+   "level": 5,
+   "comment": {
+    "es": "interactividad, DOM, lógica",
+    "pt": "interatividade, DOM, lógica",
+    "en": "interactivity, DOM, logic"
+   }
+  },
+  {
+   "mod": "Three.js",
+   "level": 3,
+   "comment": {
+    "es": "escenas y juegos 3D",
+    "pt": "cenas e jogos 3D",
+    "en": "scenes and 3D games"
+   }
+  },
+  {
+   "mod": "Vite",
+   "level": 4,
+   "comment": {
+    "es": "build y servidor de desarrollo",
+    "pt": "build e servidor de desenvolvimento",
+    "en": "build and dev server"
+   }
+  },
+  {
+   "mod": "CSS",
+   "level": 3,
+   "comment": {
+    "es": "diseño y estilos",
+    "pt": "design e estilos",
+    "en": "layout and style"
+   }
+  },
+  {
+   "mod": "Git",
+   "level": 2,
+   "comment": {
+    "es": "control de versiones",
+    "pt": "controle de versão",
+    "en": "version control"
+   }
+  },
+  {
+   "mod": "UX-UI",
+   "level": 3,
+   "comment": {
+    "es": "experiencia sin anuncios ni ruido",
+    "pt": "experiência sem anúncios nem ruído",
+    "en": "experience without ads or noise"
+   }
+  }
+ ],
+ "GAMES": [
+  {
+   "id": "resenha-shenanigans",
+   "name": {
+    "es": "Resenha Shenanigans",
+    "pt": "Resenha Shenanigans",
+    "en": "Resenha Shenanigans"
+   },
+   "url": "https://resenhashenanigans.vercel.app",
+   "genre": "Action",
+   "tags": [
+    "Action",
+    "Fighting",
+    "Arcade"
+   ],
+   "description": {
+    "es": "Juego de lucha rápido: combos, poderes y rounds caóticos.",
+    "pt": "Jogo de luta rápido: combos, poderes e rounds caóticos.",
+    "en": "A fast fighting game: combos, powers and chaotic rounds."
+   },
+   "image": "assets/game-previews/resenha-shenanigans.svg",
+   "difficulty": 3,
+   "date": "2026-10-22",
+   "updated": true,
+   "featured": true,
+   "keywords": "fighting, lucha, action, arcade, resenha",
+   "relatedTags": [
+    "Action",
+    "Arcade",
+    "Fighting"
+   ]
+  },
+  {
+   "id": "pocket-ranch-stories",
+   "name": {
+    "es": "Pocket Ranch Stories",
+    "pt": "Pocket Ranch Stories",
+    "en": "Pocket Ranch Stories"
+   },
+   "url": "https://pocketranch.base44.app",
+   "genre": "Adventure",
+   "tags": [
+    "Adventure",
+    "Story",
+    "Casual"
+   ],
+   "description": {
+    "es": "Aventura en un rancho de bolsillo: historias, exploración y personajes.",
+    "pt": "Aventura em um rancho de bolso: histórias, exploração e personagens.",
+    "en": "A pocket-sized ranch adventure with stories, exploration and characters."
+   },
+   "image": "assets/game-previews/pocket-ranch-stories.svg",
+   "difficulty": 2,
+   "date": "2026-10-21",
+   "updated": true,
+   "featured": false,
+   "keywords": "adventure, ranch, story, casual, exploration",
+   "relatedTags": [
+    "Adventure",
+    "Casual"
+   ]
+  },
+  {
+   "id": "tango-slime-siege",
+   "name": {
+    "es": "Tango Slime Siege",
+    "pt": "Tango Slime Siege",
+    "en": "Tango Slime Siege"
+   },
+   "url": "https://tango-slime-siege.vercel.app/",
+   "genre": "Strategy",
+   "tags": [
+    "Strategy",
+    "Defense",
+    "Arcade"
+   ],
+   "description": {
+    "es": "Tower defense: coloca torres y frena oleadas de slimes.",
+    "pt": "Tower defense: posicione torres e pare ondas de slimes.",
+    "en": "Tower defense: place towers and stop waves of slimes."
+   },
+   "image": "assets/game-previews/tango-slime-siege.svg",
+   "difficulty": 3,
+   "date": "2026-10-20",
+   "updated": true,
+   "featured": false,
+   "keywords": "tower defense, slime, strategy, waves",
+   "relatedTags": [
+    "Strategy",
+    "Arcade"
+   ]
+  },
+  {
+   "id": "santi-kart",
+   "name": {
+    "es": "Santi Kart",
+    "pt": "Santi Kart",
+    "en": "Santi Kart"
+   },
+   "url": "https://unregaloamihermano-umber.vercel.app/",
+   "genre": "Racing",
+   "tags": [
+    "Racing",
+    "Arcade",
+    "Sports"
+   ],
+   "description": {
+    "es": "Carreras arcade: derrapes, ítems y vueltas contra el reloj.",
+    "pt": "Corridas arcade: derrapagens, itens e voltas contra o relógio.",
+    "en": "Arcade racing: drifts, items and laps against the clock."
+   },
+   "image": "assets/game-previews/santi-kart.svg",
+   "difficulty": 2,
+   "date": "2026-10-19",
+   "updated": true,
+   "featured": false,
+   "keywords": "racing, kart, arcade, drift, sports",
+   "relatedTags": [
+    "Racing",
+    "Arcade",
+    "Sports"
+   ]
+  },
+  {
+   "id": "neon-boss-rush",
+   "name": {
+    "es": "Neon Boss Rush",
+    "pt": "Neon Boss Rush",
+    "en": "Neon Boss Rush"
+   },
+   "url": "https://feliforge.github.io/NeonBossRush/",
+   "genre": "Action",
+   "tags": [
+    "Action",
+    "Arcade",
+    "Boss"
+   ],
+   "description": {
+    "es": "Boss rush 3D con jefes caóticos, héroes y power-ups.",
+    "pt": "Boss rush 3D com chefes caóticos, heróis e power-ups.",
+    "en": "A 3D boss rush with chaotic bosses, heroes and power-ups."
+   },
+   "image": "assets/game-previews/neon-boss-rush.svg",
+   "difficulty": 4,
+   "date": "2026-09-14",
+   "updated": true,
+   "featured": false,
+   "keywords": "action, arcade, boss rush, neon, 3D",
+   "relatedTags": [
+    "Action",
+    "Arcade"
+   ]
+  },
+  {
+   "id": "vital-smash-4p",
+   "name": {
+    "es": "Vital Smash 4P",
+    "pt": "Vital Smash 4P",
+    "en": "Vital Smash 4P"
+   },
+   "url": "https://vitalsmash.netlify.app",
+   "genre": "Action",
+   "tags": [
+    "Action",
+    "Casual",
+    "Multiplayer"
+   ],
+   "description": {
+    "es": "Versión multijugador de Vital Smash para partidas locales de hasta cuatro jugadores.",
+    "pt": "Versão multiplayer de Vital Smash para partidas locais de até quatro jogadores.",
+    "en": "A multiplayer version of Vital Smash for local games with up to four players."
+   },
+   "image": "assets/game-previews/vital-smash-4p.svg",
+   "difficulty": 2,
+   "date": "2026-09-02",
+   "updated": true,
+   "featured": false,
+   "keywords": "action, multiplayer, local, 4 player",
+   "relatedTags": [
+    "Action",
+    "Casual"
+   ]
+  },
+  {
+   "id": "vital-smash",
+   "name": {
+    "es": "Vital Smash",
+    "pt": "Vital Smash",
+    "en": "Vital Smash"
+   },
+   "url": "https://vitalsmash.netlify.app",
+   "genre": "Action",
+   "tags": [
+    "Action",
+    "Casual",
+    "Education"
+   ],
+   "description": {
+    "es": "Juego educativo de acción inspirado en los Objetivos de Desarrollo Sostenible.",
+    "pt": "Jogo educativo de ação inspirado nos Objetivos de Desenvolvimento Sustentável.",
+    "en": "An educational action game inspired by the Sustainable Development Goals."
+   },
+   "image": "assets/game-previews/vital-smash.svg",
+   "difficulty": 2,
+   "date": "2026-09-01",
+   "updated": false,
+   "featured": false,
+   "keywords": "education, action, SDG, sustainability",
+   "relatedTags": [
+    "Action",
+    "Education"
+   ]
+  },
+  {
+   "id": "resenha-fut-9c",
+   "name": {
+    "es": "Resenha Fut 9C",
+    "pt": "Resenha Fut 9C",
+    "en": "Resenha Fut 9C"
+   },
+   "url": "https://mostra9c2026.netlify.app/",
+   "genre": "Sports",
+   "tags": [
+    "Sports",
+    "Arcade",
+    "Action"
+   ],
+   "description": {
+    "es": "Fútbol arcade caótico con IA, cooperativo local e ítems inesperados.",
+    "pt": "Futebol arcade caótico com IA, cooperativo local e itens inesperados.",
+    "en": "Chaotic arcade football with AI, local co-op and unexpected items."
+   },
+   "image": "assets/game-previews/resenha-fut-9c.svg",
+   "difficulty": 3,
+   "date": "2026-08-10",
+   "updated": false,
+   "featured": false,
+   "keywords": "football, soccer, sports, arcade, multiplayer",
+   "relatedTags": [
+    "Sports",
+    "Arcade"
+   ]
+  },
+  {
+   "id": "tomato-smash",
+   "name": {
+    "es": "Tomato Smash",
+    "pt": "Tomato Smash",
+    "en": "Tomato Smash"
+   },
+   "url": "https://tomatosmash.netlify.app/",
+   "genre": "Arcade",
+   "tags": [
+    "Arcade",
+    "Action",
+    "Casual"
+   ],
+   "description": {
+    "es": "Aplasta tomates, encadena combos y supera tus mejores marcas.",
+    "pt": "Esmague tomates, faça combos e supere suas melhores marcas.",
+    "en": "Smash tomatoes, chain combos and beat your best scores."
+   },
+   "image": "assets/game-previews/tomato-smash.svg",
+   "difficulty": 2,
+   "date": "2026-08-05",
+   "updated": false,
+   "featured": false,
+   "keywords": "arcade, tomato, casual, score",
+   "relatedTags": [
+    "Arcade",
+    "Casual"
+   ]
+  },
+  {
+   "id": "the-6-warriors",
+   "name": {
+    "es": "The 6 Warriors",
+    "pt": "The 6 Warriors",
+    "en": "The 6 Warriors"
+   },
+   "url": "https://the6warriors.netlify.app/",
+   "genre": "Action",
+   "tags": [
+    "Action",
+    "Arcade",
+    "Survival"
+   ],
+   "description": {
+    "es": "Sobrevive a oleadas con seis guerreros, bosses, XP y habilidades.",
+    "pt": "Sobreviva a ondas com seis guerreiros, chefes, XP e habilidades.",
+    "en": "Survive waves with six warriors, bosses, XP and abilities."
+   },
+   "image": "assets/game-previews/the-6-warriors.svg",
+   "difficulty": 3,
+   "date": "2026-07-20",
+   "updated": true,
+   "featured": false,
+   "keywords": "action, survival, warriors, waves, boss",
+   "relatedTags": [
+    "Action",
+    "Arcade"
+   ]
+  },
+  {
+   "id": "goofy-boxes",
+   "name": {
+    "es": "Goofy Boxes",
+    "pt": "Goofy Boxes",
+    "en": "Goofy Boxes"
+   },
+   "url": "https://goofyboxies.netlify.app/",
+   "genre": "Casual",
+   "tags": [
+    "Casual",
+    "Collector",
+    "Arcade"
+   ],
+   "description": {
+    "es": "Abre cajas absurdas, colecciona cosas y desbloquea logros.",
+    "pt": "Abra caixas absurdas, colecione coisas e desbloqueie conquistas.",
+    "en": "Open ridiculous boxes, collect things and unlock achievements."
+   },
+   "image": "assets/game-previews/goofy-boxes.svg",
+   "difficulty": 1,
+   "date": "2026-07-01",
+   "updated": false,
+   "featured": false,
+   "keywords": "casual, collector, boxes, achievements",
+   "relatedTags": [
+    "Casual",
+    "Arcade"
+   ]
+  },
+  {
+   "id": "custom-clicker",
+   "name": {
+    "es": "Custom Clicker",
+    "pt": "Custom Clicker",
+    "en": "Custom Clicker"
+   },
+   "url": "https://customclicker4u.netlify.app/",
+   "genre": "Casual",
+   "tags": [
+    "Casual",
+    "Idle",
+    "Clicker"
+   ],
+   "description": {
+    "es": "Un clicker simple con producción y mejoras para seguir creciendo.",
+    "pt": "Um clicker simples com produção e melhorias para continuar crescendo.",
+    "en": "A simple clicker with production and upgrades to keep growing."
+   },
+   "image": "assets/game-previews/custom-clicker.svg",
+   "difficulty": 1,
+   "date": "2026-06-15",
+   "updated": false,
+   "featured": false,
+   "keywords": "idle, clicker, casual, incremental",
+   "relatedTags": [
+    "Casual"
+   ]
+  },
+  {
+   "id": "supra-meirro",
+   "name": {
+    "es": "Supra Meirro",
+    "pt": "Supra Meirro",
+    "en": "Supra Meirro"
+   },
+   "url": "https://14yearoldcoding.neocities.org/",
+   "genre": "Arcade",
+   "tags": [
+    "Arcade",
+    "Action",
+    "Retro"
+   ],
+   "description": {
+    "es": "Una experiencia arcade retro con controles simples y niveles para explorar.",
+    "pt": "Uma experiência arcade retrô com controles simples e níveis para explorar.",
+    "en": "A retro arcade experience with simple controls and levels to explore."
+   },
+   "image": "assets/game-previews/supra-meirro.svg",
+   "difficulty": 2,
+   "date": "2026-05-20",
+   "updated": false,
+   "featured": false,
+   "keywords": "arcade, retro, action, platform",
+   "relatedTags": [
+    "Arcade",
+    "Action"
+   ]
+  }
+ ],
+ "COPY": {
+  "es": {
+   "about": [
+    "Empecé a programar por curiosidad: quería entender cómo funcionaban las páginas que usaba todos los días. Ahora paso mi tiempo libre escribiendo HTML y JavaScript, armando interfaces, probando ideas y aprendiendo de cada error.",
+    "Me interesa especialmente el front-end: cómo se ve, cómo se siente y cómo responde un sitio cuando alguien lo usa. Cada proyecto nuevo es una excusa para aprender algo que todavía no sé.",
+    "No me gustan los sitios llenos de anuncios que interrumpen la experiencia. Por eso busco formas honestas de monetizar — donaciones, funciones premium, colaboraciones — sin llenar mis páginas de banners."
+   ],
+   "quote": "Construir productos que la gente quiera usar, no que tenga que soportar.",
+   "roadmap": [
+    {
+     "stage": "Ahora",
+     "title": "Aprender construyendo",
+     "body": "Practicar HTML y JavaScript todos los días, publicar sitios propios y aprender de cada proyecto terminado.",
+     "active": true
+    },
+    {
+     "stage": "Siguiente",
+     "title": "Monetizar sin anuncios",
+     "body": "Encontrar formas honestas de ganar dinero con mis sitios — donaciones, funciones premium, colaboraciones — sin banners que arruinen la experiencia."
+    },
+    {
+     "stage": "Meta",
+     "title": "Ser un desarrollador de apps reconocido",
+     "body": "Crear aplicaciones que la gente use y recomiende, y construir una carrera como desarrollador respetado en la comunidad."
+    }
+   ]
+  },
+  "pt": {
+   "about": [
+    "Comecei a programar por curiosidade: queria entender como funcionavam as páginas que eu usava todo dia. Agora passo meu tempo livre escrevendo HTML e JavaScript, montando interfaces, testando ideias e aprendendo com cada erro.",
+    "Me interessa especialmente o front-end: como um site aparece, como se sente e como responde quando alguém usa. Cada projeto novo é uma desculpa para aprender o que eu ainda não sei.",
+    "Não gosto de sites cheios de anúncios que interrompem a experiência. Por isso busco formas honestas de monetizar — doações, funções premium, colaborações — sem encher as páginas de banners."
+   ],
+   "quote": "Construir produtos que as pessoas queiram usar, não que tenham de aguentar.",
+   "roadmap": [
+    {
+     "stage": "Agora",
+     "title": "Aprender construindo",
+     "body": "Praticar HTML e JavaScript todos os dias, publicar sites próprios e aprender com cada projeto terminado.",
+     "active": true
+    },
+    {
+     "stage": "Seguinte",
+     "title": "Monetizar sem anúncios",
+     "body": "Encontrar formas honestas de ganhar com os sites — doações, funções premium, colaborações — sem banners que arruínem a experiência."
+    },
+    {
+     "stage": "Meta",
+     "title": "Ser um desenvolvedor de apps reconhecido",
+     "body": "Criar aplicativos que as pessoas usem e recomendem, e construir uma carreira como desenvolvedor respeitado."
+    }
+   ]
+  },
+  "en": {
+   "about": [
+    "I started coding out of curiosity: I wanted to understand how the pages I used every day actually worked. Now I spend free time writing HTML and JavaScript, building interfaces, trying ideas, and learning from every mistake.",
+    "I'm especially drawn to front-end: how a site looks, how it feels, and how it responds when someone uses it. Each new project is an excuse to learn something I don't know yet.",
+    "I don't like sites stuffed with ads that interrupt the experience. That's why I'm looking for honest ways to monetize — donations, premium features, collabs — without filling pages with banners."
+   ],
+   "quote": "Build products people want to use, not ones they have to put up with.",
+   "roadmap": [
+    {
+     "stage": "Now",
+     "title": "Learn by shipping",
+     "body": "Practice HTML and JavaScript every day, publish my own sites, and learn from every finished project.",
+     "active": true
+    },
+    {
+     "stage": "Next",
+     "title": "Monetize without ads",
+     "body": "Find honest ways to earn from my sites — donations, premium features, collabs — without banners that ruin the experience."
+    },
+    {
+     "stage": "Goal",
+     "title": "Become a recognized app developer",
+     "body": "Create apps people use and recommend, and build a career as a respected developer in the community."
+    }
+   ]
+  }
+ }
+}

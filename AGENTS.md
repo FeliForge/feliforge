@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Site is a React rebuild of the FeliForge Base44 site (visuals) using the static beta code's content; no backend is needed. Why: it is a pure content/portfolio site.
+- Games, projects, skills and about/roadmap copy live in src/content/data.json (extracted from the beta code); UI strings for ES/PT/EN live in src/content/site.ts. Why: one place to add a game or edit text.
+- Game art is looked up by game id from src/assets/games/<id>.svg.asset.json. Why: adding a game only needs a data entry plus its art pointer.
+- Language choice is stored in localStorage under "felipe-lang" and read in an effect. Why: matches the original site and avoids hydration mismatches.
