@@ -62,14 +62,22 @@ export function Hero() {
         </div>
         <div className="relative mx-auto w-full max-w-md">
           <div className="overflow-hidden rounded-3xl border border-border bg-background shadow-glow">
-            <img
-              src={images.forgyNeutral}
-              alt="Forgy, la mascota oficial de FeliForge Studios"
-              width={800}
-              height={830}
-              fetchPriority="high"
-              className="aspect-square w-full object-cover"
-            />
+            <button
+              type="button"
+              onClick={() => { window.location.href = "https://feliforge.netlify.app"; }}
+              aria-label="Entrar al juego de Forgy"
+              title="¡Haz clic para jugar con Forgy!"
+              className="block w-full cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            >
+              <img
+                src={images.forgyNeutral}
+                alt="Forgy, la mascota oficial de FeliForge Studios"
+                width={800}
+                height={830}
+                fetchPriority="high"
+                className="aspect-square w-full object-cover"
+              />
+            </button>
             <div className="flex items-center justify-between border-t border-border px-5 py-4">
               <span className="eyebrow">{t.mascot}</span>
               <span className="eyebrow flex items-center gap-2 text-primary">
