@@ -3,10 +3,10 @@ import markAsset from "@/assets/feliforge-mark.png.asset.json";
 import forgyNeutral from "@/assets/forgy-neutro.webp.asset.json";
 import forgyThinking from "@/assets/forgy-thinking.webp.asset.json";
 import forgyLike from "@/assets/forgy-like.webp.asset.json";
-import pix1 from "@/assets/qr/pix-1.jpeg.asset.json";
-import pix2 from "@/assets/qr/pix-2.jpeg.asset.json";
-import pix3 from "@/assets/qr/pix-3.jpeg.asset.json";
-import pix4 from "@/assets/qr/pix-4.jpeg.asset.json";
+const pix1 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/7dae881d09c1b5c885c729c4a7eb6ab8_pix-1.jpeg";
+const pix2 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/344de68b54f68fbf491a2c09af51a994_pix-2.jpeg";
+const pix3 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/ba8ebb0422b084d263e8ad357f7ab8bd_pix-3.jpeg";
+const pix4 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/0477f1a41dd4e5a5df7deff273773e5a_pix-4.jpeg";
 
 const artModules = import.meta.glob<{ default: { url: string } }>("../assets/games/*.svg.asset.json", {
   eager: true,
@@ -65,10 +65,10 @@ export const images = {
 };
 
 export const PIX_OPTIONS = [
-  { label: "R$5", src: pix1.url },
-  { label: "R$10", src: pix2.url },
-  { label: "R$15", src: pix3.url },
-  { label: "R$20", src: pix4.url },
+  { label: "R$5", src: pix1 },
+  { label: "R$10", src: pix2 },
+  { label: "R$15", src: pix3 },
+  { label: "R$20", src: pix4 },
 ];
 
 export function gameArt(id: string): string {
