@@ -7,49 +7,18 @@
   <style>
     :root { color-scheme: dark; }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-      background: #0b0e14;
-      color: #e8eaef;
-      padding: 2rem 1rem;
-    }
-    header { max-width: 1100px; margin: 0 auto 2rem; }
-    h1 { font-size: 1.8rem; margin: 0 0 .3rem; }
-    header p { color: #9aa3b2; margin: 0; }
-    main {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 1.25rem;
-    }
-    .card {
-      background: #121722;
-      border: 1px solid #232c3d;
-      border-radius: 12px;
-      padding: 1rem;
-      display: flex;
-      flex-direction: column;
-      gap: .75rem;
-    }
-    .card h2 { font-size: 1rem; margin: 0; color: #ff9b6a; text-transform: uppercase; letter-spacing: .04em; }
-    .preview svg { width: 100%; height: auto; border-radius: 8px; display: block; }
-    details { font-size: .85rem; }
-    summary { cursor: pointer; color: #9aa3b2; }
-    pre {
-      background: #0a0d13;
-      border: 1px solid #232c3d;
-      border-radius: 8px;
-      padding: .75rem;
-      overflow-x: auto;
-      white-space: pre-wrap;
-      word-break: break-all;
-      font-size: .75rem;
-      line-height: 1.4;
-      max-height: 260px;
-    }
-    footer { max-width: 1100px; margin: 2rem auto 0; color: #9aa3b2; font-size: .8rem; }
+    body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:#0b0e14; color:#e8eaef; padding:2rem 1rem; }
+    header { max-width:1100px; margin:0 auto 2rem; }
+    h1 { font-size:1.8rem; margin:0 0 .3rem; }
+    header p { color:#9aa3b2; margin:0; }
+    main { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:1.25rem; }
+    .card { background:#121722; border:1px solid #232c3d; border-radius:12px; padding:1rem; display:flex; flex-direction:column; gap:.75rem; }
+    .card h2 { font-size:1rem; margin:0; color:#ff9b6a; text-transform:uppercase; letter-spacing:.04em; }
+    .preview svg { width:100%; height:auto; aspect-ratio:800/500; border-radius:8px; display:block; background:#090b10; }
+    details { font-size:.85rem; }
+    summary { cursor:pointer; color:#9aa3b2; }
+    pre { background:#0a0d13; border:1px solid #232c3d; border-radius:8px; padding:.75rem; overflow:auto; white-space:pre-wrap; word-break:break-all; font-size:.75rem; line-height:1.4; max-height:260px; }
+    footer { max-width:1100px; margin:2rem auto 0; color:#9aa3b2; font-size:.8rem; }
   </style>
 </head>
 <body>
@@ -62,7 +31,7 @@
         <h2>Custom Clicker</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="280" r="105" fill="#ff9b6a"/><text x="360" y="300" fill="#090b10" font-family="monospace" font-size="54" font-weight="700">+</text><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">CUSTOM CLICKER</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">CASUAL / IDLE</text></svg></div>
         <details>
-          <summary>Código SVG (custom-clicker.svg)</summary>
+          <summary>Ver código SVG (custom-clicker.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;280&quot; r=&quot;105&quot; fill=&quot;#ff9b6a&quot;/&gt;&lt;text x=&quot;360&quot; y=&quot;300&quot; fill=&quot;#090b10&quot; font-family=&quot;monospace&quot; font-size=&quot;54&quot; font-weight=&quot;700&quot;&gt;+&lt;/text&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;CUSTOM CLICKER&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;CASUAL / IDLE&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -70,7 +39,7 @@
         <h2>Goofy Boxes</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="300" y="190" width="200" height="170" rx="18" fill="#e8d48b"/><path d="M300 230h200M400 190v170" stroke="#090b10" stroke-width="12"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">GOOFY BOXES</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">CASUAL / COLLECTOR</text></svg></div>
         <details>
-          <summary>Código SVG (goofy-boxes.svg)</summary>
+          <summary>Ver código SVG (goofy-boxes.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;300&quot; y=&quot;190&quot; width=&quot;200&quot; height=&quot;170&quot; rx=&quot;18&quot; fill=&quot;#e8d48b&quot;/&gt;&lt;path d=&quot;M300 230h200M400 190v170&quot; stroke=&quot;#090b10&quot; stroke-width=&quot;12&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;GOOFY BOXES&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;CASUAL / COLLECTOR&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -78,7 +47,7 @@
         <h2>Neon Boss Rush</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><path d="M0 390L180 250 330 360 520 160 800 330V500H0Z" fill="#141821"/><circle cx="610" cy="160" r="80" fill="#5eead4" opacity=".85"/><text x="40" y="90" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">NEON BOSS RUSH</text><text x="42" y="130" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / ARCADE</text></svg></div>
         <details>
-          <summary>Código SVG (neon-boss-rush.svg)</summary>
+          <summary>Ver código SVG (neon-boss-rush.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;path d=&quot;M0 390L180 250 330 360 520 160 800 330V500H0Z&quot; fill=&quot;#141821&quot;/&gt;&lt;circle cx=&quot;610&quot; cy=&quot;160&quot; r=&quot;80&quot; fill=&quot;#5eead4&quot; opacity=&quot;.85&quot;/&gt;&lt;text x=&quot;40&quot; y=&quot;90&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;NEON BOSS RUSH&lt;/text&gt;&lt;text x=&quot;42&quot; y=&quot;130&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / ARCADE&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -101,7 +70,7 @@
   <text x="50" y="116" fill="#7cf6e4" font-family="monospace" font-size="18">ADVENTURE</text>
 </svg></div>
         <details>
-          <summary>Código SVG (pocket-ranch-stories.svg)</summary>
+          <summary>Ver código SVG (pocket-ranch-stories.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
   &lt;defs&gt;
     &lt;linearGradient id=&quot;sky&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;&lt;stop stop-color=&quot;#12324a&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#0c1812&quot;/&gt;&lt;/linearGradient&gt;
@@ -124,7 +93,7 @@
         <h2>Resenha Fut 9C</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="90" y="150" width="620" height="260" rx="30" fill="#141821" stroke="#5eead4" stroke-width="5"/><circle cx="400" cy="280" r="52" fill="#e8eaef"/><path d="M365 265l35-25 35 25-13 42h-44z" fill="#090b10"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">RESENHA FUT 9C</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">SPORTS / ARCADE</text></svg></div>
         <details>
-          <summary>Código SVG (resenha-fut-9c.svg)</summary>
+          <summary>Ver código SVG (resenha-fut-9c.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;90&quot; y=&quot;150&quot; width=&quot;620&quot; height=&quot;260&quot; rx=&quot;30&quot; fill=&quot;#141821&quot; stroke=&quot;#5eead4&quot; stroke-width=&quot;5&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;280&quot; r=&quot;52&quot; fill=&quot;#e8eaef&quot;/&gt;&lt;path d=&quot;M365 265l35-25 35 25-13 42h-44z&quot; fill=&quot;#090b10&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;RESENHA FUT 9C&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;SPORTS / ARCADE&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -148,7 +117,7 @@
   <text x="50" y="116" fill="#ffb086" font-family="monospace" font-size="18">FIGHTING / ACTION</text>
 </svg></div>
         <details>
-          <summary>Código SVG (resenha-shenanigans.svg)</summary>
+          <summary>Ver código SVG (resenha-shenanigans.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
   &lt;defs&gt;
     &lt;linearGradient id=&quot;bg&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;1&quot;&gt;&lt;stop stop-color=&quot;#1a0b12&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#090b10&quot;/&gt;&lt;/linearGradient&gt;
@@ -187,7 +156,7 @@
   <text x="50" y="116" fill="#f3d27a" font-family="monospace" font-size="18">RACING</text>
 </svg></div>
         <details>
-          <summary>Código SVG (santi-kart.svg)</summary>
+          <summary>Ver código SVG (santi-kart.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
   &lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#0b1020&quot;/&gt;
   &lt;path d=&quot;M-20 430C140 300 260 360 400 250S640 80 840 160&quot; fill=&quot;none&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;90&quot; stroke-linecap=&quot;round&quot;/&gt;
@@ -210,7 +179,7 @@
         <h2>Supra Meirro</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="90" y="340" width="620" height="12" fill="#5eead4"/><rect x="300" y="270" width="70" height="70" fill="#ff9b6a"/><rect x="500" y="210" width="70" height="70" fill="#e8d48b"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">SUPRA MEIRRO</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ARCADE / RETRO</text></svg></div>
         <details>
-          <summary>Código SVG (supra-meirro.svg)</summary>
+          <summary>Ver código SVG (supra-meirro.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;90&quot; y=&quot;340&quot; width=&quot;620&quot; height=&quot;12&quot; fill=&quot;#5eead4&quot;/&gt;&lt;rect x=&quot;300&quot; y=&quot;270&quot; width=&quot;70&quot; height=&quot;70&quot; fill=&quot;#ff9b6a&quot;/&gt;&lt;rect x=&quot;500&quot; y=&quot;210&quot; width=&quot;70&quot; height=&quot;70&quot; fill=&quot;#e8d48b&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;SUPRA MEIRRO&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ARCADE / RETRO&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -235,7 +204,7 @@
   <text x="50" y="116" fill="#4ade80" font-family="monospace" font-size="18">TOWER DEFENSE</text>
 </svg></div>
         <details>
-          <summary>Código SVG (tango-slime-siege.svg)</summary>
+          <summary>Ver código SVG (tango-slime-siege.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
   &lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#07140f&quot;/&gt;
   &lt;circle cx=&quot;160&quot; cy=&quot;140&quot; r=&quot;180&quot; fill=&quot;#34d399&quot; opacity=&quot;.12&quot;/&gt;
@@ -260,7 +229,7 @@
         <h2>The 6 Warriors</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><g fill="#141821" stroke="#5eead4" stroke-width="4"><circle cx="180" cy="280" r="65"/><circle cx="310" cy="280" r="65"/><circle cx="440" cy="280" r="65"/><circle cx="570" cy="280" r="65"/></g><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">THE 6 WARRIORS</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / SURVIVAL</text></svg></div>
         <details>
-          <summary>Código SVG (the-6-warriors.svg)</summary>
+          <summary>Ver código SVG (the-6-warriors.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;g fill=&quot;#141821&quot; stroke=&quot;#5eead4&quot; stroke-width=&quot;4&quot;&gt;&lt;circle cx=&quot;180&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;circle cx=&quot;310&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;circle cx=&quot;440&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;circle cx=&quot;570&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;THE 6 WARRIORS&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / SURVIVAL&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -268,7 +237,7 @@
         <h2>Tomato Smash</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="275" r="110" fill="#ff5f56"/><path d="M400 165l-20-55 55 30 35-30-5 65" fill="#5eead4"/><circle cx="365" cy="260" r="15" fill="#090b10"/><circle cx="435" cy="260" r="15" fill="#090b10"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">TOMATO SMASH</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ARCADE / CASUAL</text></svg></div>
         <details>
-          <summary>Código SVG (tomato-smash.svg)</summary>
+          <summary>Ver código SVG (tomato-smash.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;275&quot; r=&quot;110&quot; fill=&quot;#ff5f56&quot;/&gt;&lt;path d=&quot;M400 165l-20-55 55 30 35-30-5 65&quot; fill=&quot;#5eead4&quot;/&gt;&lt;circle cx=&quot;365&quot; cy=&quot;260&quot; r=&quot;15&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;435&quot; cy=&quot;260&quot; r=&quot;15&quot; fill=&quot;#090b10&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;TOMATO SMASH&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ARCADE / CASUAL&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -276,7 +245,7 @@
         <h2>Vital Smash 4P</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="55" y="170" width="130" height="130" rx="18" fill="#5eead4"/><rect x="215" y="170" width="130" height="130" rx="18" fill="#ff9b6a"/><rect x="375" y="170" width="130" height="130" rx="18" fill="#e8d48b"/><rect x="535" y="170" width="130" height="130" rx="18" fill="#8b93a7"/><text x="50" y="85" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">VITAL SMASH 4P</text><text x="52" y="125" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / MULTIPLAYER</text></svg></div>
         <details>
-          <summary>Código SVG (vital-smash-4p.svg)</summary>
+          <summary>Ver código SVG (vital-smash-4p.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;55&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#5eead4&quot;/&gt;&lt;rect x=&quot;215&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#ff9b6a&quot;/&gt;&lt;rect x=&quot;375&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#e8d48b&quot;/&gt;&lt;rect x=&quot;535&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#8b93a7&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;85&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;VITAL SMASH 4P&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;125&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / MULTIPLAYER&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
@@ -284,11 +253,11 @@
         <h2>Vital Smash</h2>
         <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="280" r="120" fill="#5eead4"/><circle cx="350" cy="250" r="22" fill="#090b10"/><circle cx="450" cy="250" r="22" fill="#090b10"/><path d="M330 320Q400 370 470 320" fill="none" stroke="#090b10" stroke-width="14"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">VITAL SMASH</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / EDUCATION</text></svg></div>
         <details>
-          <summary>Código SVG (vital-smash.svg)</summary>
+          <summary>Ver código SVG (vital-smash.svg)</summary>
           <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;280&quot; r=&quot;120&quot; fill=&quot;#5eead4&quot;/&gt;&lt;circle cx=&quot;350&quot; cy=&quot;250&quot; r=&quot;22&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;450&quot; cy=&quot;250&quot; r=&quot;22&quot; fill=&quot;#090b10&quot;/&gt;&lt;path d=&quot;M330 320Q400 370 470 320&quot; fill=&quot;none&quot; stroke=&quot;#090b10&quot; stroke-width=&quot;14&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;VITAL SMASH&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / EDUCATION&lt;/text&gt;&lt;/svg&gt;</code></pre>
         </details>
       </article>
   </main>
-  <footer>Generado desde https://github.com/FeliForge/felipe-dev/tree/main/assets/game-previews</footer>
+  <footer>Generado desde public/assets/game-previews/*.svg — Monday, December 07, 2026</footer>
 </body>
 </html>
