@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Previews — SVG Assets</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0b0e14;
+      color: #e8eaef;
+      padding: 2rem 1rem;
+    }
+    header { max-width: 1100px; margin: 0 auto 2rem; }
+    h1 { font-size: 1.8rem; margin: 0 0 .3rem; }
+    header p { color: #9aa3b2; margin: 0; }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: #121722;
+      border: 1px solid #232c3d;
+      border-radius: 12px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: .75rem;
+    }
+    .card h2 { font-size: 1rem; margin: 0; color: #ff9b6a; text-transform: uppercase; letter-spacing: .04em; }
+    .preview svg { width: 100%; height: auto; border-radius: 8px; display: block; }
+    details { font-size: .85rem; }
+    summary { cursor: pointer; color: #9aa3b2; }
+    pre {
+      background: #0a0d13;
+      border: 1px solid #232c3d;
+      border-radius: 8px;
+      padding: .75rem;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+      font-size: .75rem;
+      line-height: 1.4;
+      max-height: 260px;
+    }
+    footer { max-width: 1100px; margin: 2rem auto 0; color: #9aa3b2; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 Game Previews — Assets SVG</h1>
+    <p>Vista previa y código fuente de los 13 SVG de <code>assets/game-previews</code>.</p>
+  </header>
+  <main>
+      <article class="card">
+        <h2>Custom Clicker</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="280" r="105" fill="#ff9b6a"/><text x="360" y="300" fill="#090b10" font-family="monospace" font-size="54" font-weight="700">+</text><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">CUSTOM CLICKER</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">CASUAL / IDLE</text></svg></div>
+        <details>
+          <summary>Código SVG (custom-clicker.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;280&quot; r=&quot;105&quot; fill=&quot;#ff9b6a&quot;/&gt;&lt;text x=&quot;360&quot; y=&quot;300&quot; fill=&quot;#090b10&quot; font-family=&quot;monospace&quot; font-size=&quot;54&quot; font-weight=&quot;700&quot;&gt;+&lt;/text&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;CUSTOM CLICKER&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;CASUAL / IDLE&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Goofy Boxes</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="300" y="190" width="200" height="170" rx="18" fill="#e8d48b"/><path d="M300 230h200M400 190v170" stroke="#090b10" stroke-width="12"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">GOOFY BOXES</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">CASUAL / COLLECTOR</text></svg></div>
+        <details>
+          <summary>Código SVG (goofy-boxes.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;300&quot; y=&quot;190&quot; width=&quot;200&quot; height=&quot;170&quot; rx=&quot;18&quot; fill=&quot;#e8d48b&quot;/&gt;&lt;path d=&quot;M300 230h200M400 190v170&quot; stroke=&quot;#090b10&quot; stroke-width=&quot;12&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;GOOFY BOXES&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;CASUAL / COLLECTOR&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Neon Boss Rush</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><path d="M0 390L180 250 330 360 520 160 800 330V500H0Z" fill="#141821"/><circle cx="610" cy="160" r="80" fill="#5eead4" opacity=".85"/><text x="40" y="90" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">NEON BOSS RUSH</text><text x="42" y="130" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / ARCADE</text></svg></div>
+        <details>
+          <summary>Código SVG (neon-boss-rush.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;path d=&quot;M0 390L180 250 330 360 520 160 800 330V500H0Z&quot; fill=&quot;#141821&quot;/&gt;&lt;circle cx=&quot;610&quot; cy=&quot;160&quot; r=&quot;80&quot; fill=&quot;#5eead4&quot; opacity=&quot;.85&quot;/&gt;&lt;text x=&quot;40&quot; y=&quot;90&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;NEON BOSS RUSH&lt;/text&gt;&lt;text x=&quot;42&quot; y=&quot;130&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / ARCADE&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Pocket Ranch Stories</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#12324a"/><stop offset="1" stop-color="#0c1812"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="640" cy="110" r="48" fill="#f3d27a"/>
+  <path d="M0 280c120-70 180-20 300 10s180-80 280-20 140 30 220-10v240H0Z" fill="#1d3b2a"/>
+  <path d="M0 360c140-40 220 20 360 10s180-50 440 20v110H0Z" fill="#24543a"/>
+  <rect x="330" y="210" width="150" height="110" fill="#8b4518"/>
+  <polygon points="310,210 405,140 500,210" fill="#c2410c"/>
+  <rect x="385" y="250" width="40" height="70" fill="#1a120c"/>
+  <circle cx="180" cy="330" r="18" fill="#f4f6fb"/>
+  <rect x="164" y="348" width="32" height="28" rx="6" fill="#7cf6e4"/>
+  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="38" font-weight="700">POCKET RANCH STORIES</text>
+  <text x="50" y="116" fill="#7cf6e4" font-family="monospace" font-size="18">ADVENTURE</text>
+</svg></div>
+        <details>
+          <summary>Código SVG (pocket-ranch-stories.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;sky&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;0&quot; y2=&quot;1&quot;&gt;&lt;stop stop-color=&quot;#12324a&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#0c1812&quot;/&gt;&lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;url(#sky)&quot;/&gt;
+  &lt;circle cx=&quot;640&quot; cy=&quot;110&quot; r=&quot;48&quot; fill=&quot;#f3d27a&quot;/&gt;
+  &lt;path d=&quot;M0 280c120-70 180-20 300 10s180-80 280-20 140 30 220-10v240H0Z&quot; fill=&quot;#1d3b2a&quot;/&gt;
+  &lt;path d=&quot;M0 360c140-40 220 20 360 10s180-50 440 20v110H0Z&quot; fill=&quot;#24543a&quot;/&gt;
+  &lt;rect x=&quot;330&quot; y=&quot;210&quot; width=&quot;150&quot; height=&quot;110&quot; fill=&quot;#8b4518&quot;/&gt;
+  &lt;polygon points=&quot;310,210 405,140 500,210&quot; fill=&quot;#c2410c&quot;/&gt;
+  &lt;rect x=&quot;385&quot; y=&quot;250&quot; width=&quot;40&quot; height=&quot;70&quot; fill=&quot;#1a120c&quot;/&gt;
+  &lt;circle cx=&quot;180&quot; cy=&quot;330&quot; r=&quot;18&quot; fill=&quot;#f4f6fb&quot;/&gt;
+  &lt;rect x=&quot;164&quot; y=&quot;348&quot; width=&quot;32&quot; height=&quot;28&quot; rx=&quot;6&quot; fill=&quot;#7cf6e4&quot;/&gt;
+  &lt;text x=&quot;48&quot; y=&quot;78&quot; fill=&quot;#f4f6fb&quot; font-family=&quot;monospace&quot; font-size=&quot;38&quot; font-weight=&quot;700&quot;&gt;POCKET RANCH STORIES&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;116&quot; fill=&quot;#7cf6e4&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ADVENTURE&lt;/text&gt;
+&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Resenha Fut 9C</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="90" y="150" width="620" height="260" rx="30" fill="#141821" stroke="#5eead4" stroke-width="5"/><circle cx="400" cy="280" r="52" fill="#e8eaef"/><path d="M365 265l35-25 35 25-13 42h-44z" fill="#090b10"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">RESENHA FUT 9C</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">SPORTS / ARCADE</text></svg></div>
+        <details>
+          <summary>Código SVG (resenha-fut-9c.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;90&quot; y=&quot;150&quot; width=&quot;620&quot; height=&quot;260&quot; rx=&quot;30&quot; fill=&quot;#141821&quot; stroke=&quot;#5eead4&quot; stroke-width=&quot;5&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;280&quot; r=&quot;52&quot; fill=&quot;#e8eaef&quot;/&gt;&lt;path d=&quot;M365 265l35-25 35 25-13 42h-44z&quot; fill=&quot;#090b10&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;RESENHA FUT 9C&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;SPORTS / ARCADE&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Resenha Shenanigans</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a0b12"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ff4d6d"/><stop offset="1" stop-color="#ffb086"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <circle cx="250" cy="250" r="150" fill="#ff4d6d" opacity=".16"/>
+  <circle cx="540" cy="230" r="120" fill="#7cf6e4" opacity=".1"/>
+  <rect x="70" y="330" width="660" height="14" rx="7" fill="#241018"/>
+  <path d="M210 340c20-90 40-140 70-150 18 40 8 110-10 150" fill="#ff4d6d"/>
+  <path d="M560 340c-16-100-48-150-78-140-10 48 8 100 18 140" fill="#7cf6e4"/>
+  <circle cx="268" cy="168" r="22" fill="#f4f6fb"/>
+  <circle cx="500" cy="168" r="22" fill="#f4f6fb"/>
+  <path d="M300 210h70l18 28-40 18z" fill="url(#glow)"/>
+  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="40" font-weight="700">RESENHA SHENANIGANS</text>
+  <text x="50" y="116" fill="#ffb086" font-family="monospace" font-size="18">FIGHTING / ACTION</text>
+</svg></div>
+        <details>
+          <summary>Código SVG (resenha-shenanigans.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
+  &lt;defs&gt;
+    &lt;linearGradient id=&quot;bg&quot; x1=&quot;0&quot; y1=&quot;0&quot; x2=&quot;1&quot; y2=&quot;1&quot;&gt;&lt;stop stop-color=&quot;#1a0b12&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#090b10&quot;/&gt;&lt;/linearGradient&gt;
+    &lt;linearGradient id=&quot;glow&quot; x1=&quot;0&quot; y1=&quot;1&quot; x2=&quot;0&quot; y2=&quot;0&quot;&gt;&lt;stop stop-color=&quot;#ff4d6d&quot;/&gt;&lt;stop offset=&quot;1&quot; stop-color=&quot;#ffb086&quot;/&gt;&lt;/linearGradient&gt;
+  &lt;/defs&gt;
+  &lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;url(#bg)&quot;/&gt;
+  &lt;circle cx=&quot;250&quot; cy=&quot;250&quot; r=&quot;150&quot; fill=&quot;#ff4d6d&quot; opacity=&quot;.16&quot;/&gt;
+  &lt;circle cx=&quot;540&quot; cy=&quot;230&quot; r=&quot;120&quot; fill=&quot;#7cf6e4&quot; opacity=&quot;.1&quot;/&gt;
+  &lt;rect x=&quot;70&quot; y=&quot;330&quot; width=&quot;660&quot; height=&quot;14&quot; rx=&quot;7&quot; fill=&quot;#241018&quot;/&gt;
+  &lt;path d=&quot;M210 340c20-90 40-140 70-150 18 40 8 110-10 150&quot; fill=&quot;#ff4d6d&quot;/&gt;
+  &lt;path d=&quot;M560 340c-16-100-48-150-78-140-10 48 8 100 18 140&quot; fill=&quot;#7cf6e4&quot;/&gt;
+  &lt;circle cx=&quot;268&quot; cy=&quot;168&quot; r=&quot;22&quot; fill=&quot;#f4f6fb&quot;/&gt;
+  &lt;circle cx=&quot;500&quot; cy=&quot;168&quot; r=&quot;22&quot; fill=&quot;#f4f6fb&quot;/&gt;
+  &lt;path d=&quot;M300 210h70l18 28-40 18z&quot; fill=&quot;url(#glow)&quot;/&gt;
+  &lt;text x=&quot;48&quot; y=&quot;78&quot; fill=&quot;#f4f6fb&quot; font-family=&quot;monospace&quot; font-size=&quot;40&quot; font-weight=&quot;700&quot;&gt;RESENHA SHENANIGANS&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;116&quot; fill=&quot;#ffb086&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;FIGHTING / ACTION&lt;/text&gt;
+&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Santi Kart</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#0b1020"/>
+  <path d="M-20 430C140 300 260 360 400 250S640 80 840 160" fill="none" stroke="#1e293b" stroke-width="90" stroke-linecap="round"/>
+  <path d="M-20 430C140 300 260 360 400 250S640 80 840 160" fill="none" stroke="#7cf6e4" stroke-width="6" stroke-dasharray="16 18"/>
+  <g transform="translate(430 230) rotate(-28)">
+    <rect x="-46" y="-16" width="92" height="36" rx="10" fill="#ff4d6d"/>
+    <rect x="28" y="-10" width="22" height="20" rx="4" fill="#f4f6fb"/>
+    <circle cx="-28" cy="22" r="10" fill="#111827"/>
+    <circle cx="24" cy="22" r="10" fill="#111827"/>
+    <circle cx="-28" cy="-20" r="10" fill="#111827"/>
+    <circle cx="24" cy="-20" r="10" fill="#111827"/>
+  </g>
+  <circle cx="690" cy="150" r="58" fill="#f3d27a" opacity=".9"/>
+  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="46" font-weight="700">SANTI KART</text>
+  <text x="50" y="116" fill="#f3d27a" font-family="monospace" font-size="18">RACING</text>
+</svg></div>
+        <details>
+          <summary>Código SVG (santi-kart.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
+  &lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#0b1020&quot;/&gt;
+  &lt;path d=&quot;M-20 430C140 300 260 360 400 250S640 80 840 160&quot; fill=&quot;none&quot; stroke=&quot;#1e293b&quot; stroke-width=&quot;90&quot; stroke-linecap=&quot;round&quot;/&gt;
+  &lt;path d=&quot;M-20 430C140 300 260 360 400 250S640 80 840 160&quot; fill=&quot;none&quot; stroke=&quot;#7cf6e4&quot; stroke-width=&quot;6&quot; stroke-dasharray=&quot;16 18&quot;/&gt;
+  &lt;g transform=&quot;translate(430 230) rotate(-28)&quot;&gt;
+    &lt;rect x=&quot;-46&quot; y=&quot;-16&quot; width=&quot;92&quot; height=&quot;36&quot; rx=&quot;10&quot; fill=&quot;#ff4d6d&quot;/&gt;
+    &lt;rect x=&quot;28&quot; y=&quot;-10&quot; width=&quot;22&quot; height=&quot;20&quot; rx=&quot;4&quot; fill=&quot;#f4f6fb&quot;/&gt;
+    &lt;circle cx=&quot;-28&quot; cy=&quot;22&quot; r=&quot;10&quot; fill=&quot;#111827&quot;/&gt;
+    &lt;circle cx=&quot;24&quot; cy=&quot;22&quot; r=&quot;10&quot; fill=&quot;#111827&quot;/&gt;
+    &lt;circle cx=&quot;-28&quot; cy=&quot;-20&quot; r=&quot;10&quot; fill=&quot;#111827&quot;/&gt;
+    &lt;circle cx=&quot;24&quot; cy=&quot;-20&quot; r=&quot;10&quot; fill=&quot;#111827&quot;/&gt;
+  &lt;/g&gt;
+  &lt;circle cx=&quot;690&quot; cy=&quot;150&quot; r=&quot;58&quot; fill=&quot;#f3d27a&quot; opacity=&quot;.9&quot;/&gt;
+  &lt;text x=&quot;48&quot; y=&quot;78&quot; fill=&quot;#f4f6fb&quot; font-family=&quot;monospace&quot; font-size=&quot;46&quot; font-weight=&quot;700&quot;&gt;SANTI KART&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;116&quot; fill=&quot;#f3d27a&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;RACING&lt;/text&gt;
+&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Supra Meirro</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="90" y="340" width="620" height="12" fill="#5eead4"/><rect x="300" y="270" width="70" height="70" fill="#ff9b6a"/><rect x="500" y="210" width="70" height="70" fill="#e8d48b"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">SUPRA MEIRRO</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ARCADE / RETRO</text></svg></div>
+        <details>
+          <summary>Código SVG (supra-meirro.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;90&quot; y=&quot;340&quot; width=&quot;620&quot; height=&quot;12&quot; fill=&quot;#5eead4&quot;/&gt;&lt;rect x=&quot;300&quot; y=&quot;270&quot; width=&quot;70&quot; height=&quot;70&quot; fill=&quot;#ff9b6a&quot;/&gt;&lt;rect x=&quot;500&quot; y=&quot;210&quot; width=&quot;70&quot; height=&quot;70&quot; fill=&quot;#e8d48b&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;SUPRA MEIRRO&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ARCADE / RETRO&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Tango Slime Siege</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#07140f"/>
+  <circle cx="160" cy="140" r="180" fill="#34d399" opacity=".12"/>
+  <rect x="90" y="250" width="46" height="150" rx="8" fill="#1f2937"/>
+  <rect x="250" y="210" width="46" height="190" rx="8" fill="#1f2937"/>
+  <rect x="410" y="240" width="46" height="160" rx="8" fill="#1f2937"/>
+  <rect x="560" y="180" width="46" height="220" rx="8" fill="#1f2937"/>
+  <circle cx="113" cy="236" r="28" fill="#a78bfa"/>
+  <circle cx="273" cy="196" r="28" fill="#7cf6e4"/>
+  <circle cx="433" cy="226" r="28" fill="#f3d27a"/>
+  <circle cx="583" cy="166" r="28" fill="#ff4d6d"/>
+  <ellipse cx="180" cy="390" rx="36" ry="24" fill="#4ade80"/>
+  <ellipse cx="340" cy="400" rx="44" ry="28" fill="#22c55e"/>
+  <ellipse cx="500" cy="386" rx="30" ry="20" fill="#86efac"/>
+  <ellipse cx="660" cy="404" rx="40" ry="26" fill="#16a34a"/>
+  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="40" font-weight="700">TANGO SLIME SIEGE</text>
+  <text x="50" y="116" fill="#4ade80" font-family="monospace" font-size="18">TOWER DEFENSE</text>
+</svg></div>
+        <details>
+          <summary>Código SVG (tango-slime-siege.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;
+  &lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#07140f&quot;/&gt;
+  &lt;circle cx=&quot;160&quot; cy=&quot;140&quot; r=&quot;180&quot; fill=&quot;#34d399&quot; opacity=&quot;.12&quot;/&gt;
+  &lt;rect x=&quot;90&quot; y=&quot;250&quot; width=&quot;46&quot; height=&quot;150&quot; rx=&quot;8&quot; fill=&quot;#1f2937&quot;/&gt;
+  &lt;rect x=&quot;250&quot; y=&quot;210&quot; width=&quot;46&quot; height=&quot;190&quot; rx=&quot;8&quot; fill=&quot;#1f2937&quot;/&gt;
+  &lt;rect x=&quot;410&quot; y=&quot;240&quot; width=&quot;46&quot; height=&quot;160&quot; rx=&quot;8&quot; fill=&quot;#1f2937&quot;/&gt;
+  &lt;rect x=&quot;560&quot; y=&quot;180&quot; width=&quot;46&quot; height=&quot;220&quot; rx=&quot;8&quot; fill=&quot;#1f2937&quot;/&gt;
+  &lt;circle cx=&quot;113&quot; cy=&quot;236&quot; r=&quot;28&quot; fill=&quot;#a78bfa&quot;/&gt;
+  &lt;circle cx=&quot;273&quot; cy=&quot;196&quot; r=&quot;28&quot; fill=&quot;#7cf6e4&quot;/&gt;
+  &lt;circle cx=&quot;433&quot; cy=&quot;226&quot; r=&quot;28&quot; fill=&quot;#f3d27a&quot;/&gt;
+  &lt;circle cx=&quot;583&quot; cy=&quot;166&quot; r=&quot;28&quot; fill=&quot;#ff4d6d&quot;/&gt;
+  &lt;ellipse cx=&quot;180&quot; cy=&quot;390&quot; rx=&quot;36&quot; ry=&quot;24&quot; fill=&quot;#4ade80&quot;/&gt;
+  &lt;ellipse cx=&quot;340&quot; cy=&quot;400&quot; rx=&quot;44&quot; ry=&quot;28&quot; fill=&quot;#22c55e&quot;/&gt;
+  &lt;ellipse cx=&quot;500&quot; cy=&quot;386&quot; rx=&quot;30&quot; ry=&quot;20&quot; fill=&quot;#86efac&quot;/&gt;
+  &lt;ellipse cx=&quot;660&quot; cy=&quot;404&quot; rx=&quot;40&quot; ry=&quot;26&quot; fill=&quot;#16a34a&quot;/&gt;
+  &lt;text x=&quot;48&quot; y=&quot;78&quot; fill=&quot;#f4f6fb&quot; font-family=&quot;monospace&quot; font-size=&quot;40&quot; font-weight=&quot;700&quot;&gt;TANGO SLIME SIEGE&lt;/text&gt;
+  &lt;text x=&quot;50&quot; y=&quot;116&quot; fill=&quot;#4ade80&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;TOWER DEFENSE&lt;/text&gt;
+&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>The 6 Warriors</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><g fill="#141821" stroke="#5eead4" stroke-width="4"><circle cx="180" cy="280" r="65"/><circle cx="310" cy="280" r="65"/><circle cx="440" cy="280" r="65"/><circle cx="570" cy="280" r="65"/></g><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">THE 6 WARRIORS</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / SURVIVAL</text></svg></div>
+        <details>
+          <summary>Código SVG (the-6-warriors.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;g fill=&quot;#141821&quot; stroke=&quot;#5eead4&quot; stroke-width=&quot;4&quot;&gt;&lt;circle cx=&quot;180&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;circle cx=&quot;310&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;circle cx=&quot;440&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;circle cx=&quot;570&quot; cy=&quot;280&quot; r=&quot;65&quot;/&gt;&lt;/g&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;THE 6 WARRIORS&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / SURVIVAL&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Tomato Smash</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="275" r="110" fill="#ff5f56"/><path d="M400 165l-20-55 55 30 35-30-5 65" fill="#5eead4"/><circle cx="365" cy="260" r="15" fill="#090b10"/><circle cx="435" cy="260" r="15" fill="#090b10"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">TOMATO SMASH</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ARCADE / CASUAL</text></svg></div>
+        <details>
+          <summary>Código SVG (tomato-smash.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;275&quot; r=&quot;110&quot; fill=&quot;#ff5f56&quot;/&gt;&lt;path d=&quot;M400 165l-20-55 55 30 35-30-5 65&quot; fill=&quot;#5eead4&quot;/&gt;&lt;circle cx=&quot;365&quot; cy=&quot;260&quot; r=&quot;15&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;435&quot; cy=&quot;260&quot; r=&quot;15&quot; fill=&quot;#090b10&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;TOMATO SMASH&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ARCADE / CASUAL&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Vital Smash 4P</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="55" y="170" width="130" height="130" rx="18" fill="#5eead4"/><rect x="215" y="170" width="130" height="130" rx="18" fill="#ff9b6a"/><rect x="375" y="170" width="130" height="130" rx="18" fill="#e8d48b"/><rect x="535" y="170" width="130" height="130" rx="18" fill="#8b93a7"/><text x="50" y="85" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">VITAL SMASH 4P</text><text x="52" y="125" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / MULTIPLAYER</text></svg></div>
+        <details>
+          <summary>Código SVG (vital-smash-4p.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;rect x=&quot;55&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#5eead4&quot;/&gt;&lt;rect x=&quot;215&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#ff9b6a&quot;/&gt;&lt;rect x=&quot;375&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#e8d48b&quot;/&gt;&lt;rect x=&quot;535&quot; y=&quot;170&quot; width=&quot;130&quot; height=&quot;130&quot; rx=&quot;18&quot; fill=&quot;#8b93a7&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;85&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;VITAL SMASH 4P&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;125&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / MULTIPLAYER&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+      <article class="card">
+        <h2>Vital Smash</h2>
+        <div class="preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="280" r="120" fill="#5eead4"/><circle cx="350" cy="250" r="22" fill="#090b10"/><circle cx="450" cy="250" r="22" fill="#090b10"/><path d="M330 320Q400 370 470 320" fill="none" stroke="#090b10" stroke-width="14"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">VITAL SMASH</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / EDUCATION</text></svg></div>
+        <details>
+          <summary>Código SVG (vital-smash.svg)</summary>
+          <pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 800 500&quot;&gt;&lt;rect width=&quot;800&quot; height=&quot;500&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;400&quot; cy=&quot;280&quot; r=&quot;120&quot; fill=&quot;#5eead4&quot;/&gt;&lt;circle cx=&quot;350&quot; cy=&quot;250&quot; r=&quot;22&quot; fill=&quot;#090b10&quot;/&gt;&lt;circle cx=&quot;450&quot; cy=&quot;250&quot; r=&quot;22&quot; fill=&quot;#090b10&quot;/&gt;&lt;path d=&quot;M330 320Q400 370 470 320&quot; fill=&quot;none&quot; stroke=&quot;#090b10&quot; stroke-width=&quot;14&quot;/&gt;&lt;text x=&quot;50&quot; y=&quot;80&quot; fill=&quot;#e8eaef&quot; font-family=&quot;monospace&quot; font-size=&quot;42&quot; font-weight=&quot;700&quot;&gt;VITAL SMASH&lt;/text&gt;&lt;text x=&quot;52&quot; y=&quot;120&quot; fill=&quot;#8b93a7&quot; font-family=&quot;monospace&quot; font-size=&quot;18&quot;&gt;ACTION / EDUCATION&lt;/text&gt;&lt;/svg&gt;</code></pre>
+        </details>
+      </article>
+  </main>
+  <footer>Generado desde https://github.com/FeliForge/felipe-dev/tree/main/assets/game-previews</footer>
+</body>
+</html>
