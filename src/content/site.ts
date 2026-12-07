@@ -1,8 +1,4 @@
 import data from "./data.json";
-import markAsset from "@/assets/feliforge-mark.png.asset.json";
-import forgyNeutral from "@/assets/forgy-neutro.webp.asset.json";
-import forgyThinking from "@/assets/forgy-thinking.webp.asset.json";
-import forgyLike from "@/assets/forgy-like.webp.asset.json";
 const pix1 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/7dae881d09c1b5c885c729c4a7eb6ab8_pix-1.jpeg";
 const pix2 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/344de68b54f68fbf491a2c09af51a994_pix-2.jpeg";
 const pix3 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/ba8ebb0422b084d263e8ad357f7ab8bd_pix-3.jpeg";
@@ -54,10 +50,11 @@ export const STORY = typed.COPY;
 export const PIX_KEY = "018.249.148-06";
 
 export const images = {
-  mark: markAsset.url,
-  forgyNeutral: forgyNeutral.url,
-  forgyThinking: forgyThinking.url,
-  forgyLike: forgyLike.url,
+  // Use stable files from /public/assets instead of generated asset manifests.
+  mark: "/assets/feliforge-logo.jpg",
+  forgyNeutral: "/assets/forgy-neutro.png",
+  forgyThinking: "/assets/forgy-thinking.png",
+  forgyLike: "/assets/forgy-like.png",
 };
 
 export const PIX_OPTIONS = [
