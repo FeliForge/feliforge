@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { gameArt, type Game } from "@/content/site";
 import { useLang } from "@/lib/i18n";
@@ -6,6 +7,7 @@ import { Dots, Tag } from "./ui";
 export function GameCard({ game }: { game: Game }) {
   const { lang, t } = useLang();
   const name = game.name[lang];
+  const [imageFailed, setImageFailed] = useState(false);
   return (
     <a
       href={game.url}
@@ -14,14 +16,21 @@ export function GameCard({ game }: { game: Game }) {
       className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card transition-colors hover:border-primary/60"
     >
       <div className="relative aspect-[16/10] overflow-hidden bg-background">
-        <img
-          src={gameArt(game.id)}
-          alt={`${name} — ${game.genre}`}
-          loading="lazy"
-          width={640}
-          height={400}
-          className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
-        />
+        {imageFailed ? (
+          <div className="flex size-full items-center justify-center bg-card px-6 text-center font-display text-lg font-semibold text-muted-foreground">
+            {name}
+          </div>
+        ) : (
+          <img
+            src={gameArt(game.id)}
+            alt={`${name} — ${game.genre}`}
+            loading="lazy"
+            width={640}
+            height={400}
+            onError={() => setImageFailed(true)}
+            className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        )}
         <span className="absolute left-4 top-4 rounded-full border border-border bg-background/80 px-2.5 py-1 font-mono text-[0.62rem] uppercase tracking-widest">
           {game.genre}
         </span>

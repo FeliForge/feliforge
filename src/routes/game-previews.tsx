@@ -1,55 +1,30 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute } from "@tanstack/react-router";
+import { GAMES, gameArt } from "@/content/site";
 
-export const Route = createFileRoute('/game-previews')({
+export const Route = createFileRoute("/game-previews")({
   component: GamePreviewsPage,
-})
-
-type Preview = { name: string; file: string; svg: string }
-
-const PREVIEWS: Preview[] = [
-  { name: 'Custom Clicker', file: 'custom-clicker.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="280" r="105" fill="#ff9b6a"/><text x="360" y="300" fill="#090b10" font-family="monospace" font-size="54" font-weight="700">+</text><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">CUSTOM CLICKER</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">CASUAL / IDLE</text></svg>' },
-  { name: 'Goofy Boxes', file: 'goofy-boxes.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="300" y="190" width="200" height="170" rx="18" fill="#e8d48b"/><path d="M300 230h200M400 190v170" stroke="#090b10" stroke-width="12"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">GOOFY BOXES</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">CASUAL / COLLECTOR</text></svg>' },
-  { name: 'Neon Boss Rush', file: 'neon-boss-rush.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><path d="M0 390L180 250 330 360 520 160 800 330V500H0Z" fill="#141821"/><circle cx="610" cy="160" r="80" fill="#5eead4" opacity=".85"/><text x="40" y="90" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">NEON BOSS RUSH</text><text x="42" y="130" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / ARCADE</text></svg>' },
-  { name: 'Pocket Ranch Stories', file: 'pocket-ranch-stories.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">\n  <defs>\n    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#12324a"/><stop offset="1" stop-color="#0c1812"/></linearGradient>\n  </defs>\n  <rect width="800" height="500" fill="url(#sky)"/>\n  <circle cx="640" cy="110" r="48" fill="#f3d27a"/>\n  <path d="M0 280c120-70 180-20 300 10s180-80 280-20 140 30 220-10v240H0Z" fill="#1d3b2a"/>\n  <path d="M0 360c140-40 220 20 360 10s180-50 440 20v110H0Z" fill="#24543a"/>\n  <rect x="330" y="210" width="150" height="110" fill="#8b4518"/>\n  <polygon points="310,210 405,140 500,210" fill="#c2410c"/>\n  <rect x="385" y="250" width="40" height="70" fill="#1a120c"/>\n  <circle cx="180" cy="330" r="18" fill="#f4f6fb"/>\n  <rect x="164" y="348" width="32" height="28" rx="6" fill="#7cf6e4"/>\n  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="38" font-weight="700">POCKET RANCH STORIES</text>\n  <text x="50" y="116" fill="#7cf6e4" font-family="monospace" font-size="18">ADVENTURE</text>\n</svg>' },
-  { name: 'Resenha Fut 9C', file: 'resenha-fut-9c.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="90" y="150" width="620" height="260" rx="30" fill="#141821" stroke="#5eead4" stroke-width="5"/><circle cx="400" cy="280" r="52" fill="#e8eaef"/><path d="M365 265l35-25 35 25-13 42h-44z" fill="#090b10"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">RESENHA FUT 9C</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">SPORTS / ARCADE</text></svg>' },
-  { name: 'Resenha Shenanigans', file: 'resenha-shenanigans.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">\n  <defs>\n    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a0b12"/><stop offset="1" stop-color="#090b10"/></linearGradient>\n    <linearGradient id="glow" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ff4d6d"/><stop offset="1" stop-color="#ffb086"/></linearGradient>\n  </defs>\n  <rect width="800" height="500" fill="url(#bg)"/>\n  <circle cx="250" cy="250" r="150" fill="#ff4d6d" opacity=".16"/>\n  <circle cx="540" cy="230" r="120" fill="#7cf6e4" opacity=".1"/>\n  <rect x="70" y="330" width="660" height="14" rx="7" fill="#241018"/>\n  <path d="M210 340c20-90 40-140 70-150 18 40 8 110-10 150" fill="#ff4d6d"/>\n  <path d="M560 340c-16-100-48-150-78-140-10 48 8 100 18 140" fill="#7cf6e4"/>\n  <circle cx="268" cy="168" r="22" fill="#f4f6fb"/>\n  <circle cx="500" cy="168" r="22" fill="#f4f6fb"/>\n  <path d="M300 210h70l18 28-40 18z" fill="url(#glow)"/>\n  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="40" font-weight="700">RESENHA SHENANIGANS</text>\n  <text x="50" y="116" fill="#ffb086" font-family="monospace" font-size="18">FIGHTING / ACTION</text>\n</svg>' },
-  { name: 'Santi Kart', file: 'santi-kart.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">\n  <rect width="800" height="500" fill="#0b1020"/>\n  <path d="M-20 430C140 300 260 360 400 250S640 80 840 160" fill="none" stroke="#1e293b" stroke-width="90" stroke-linecap="round"/>\n  <path d="M-20 430C140 300 260 360 400 250S640 80 840 160" fill="none" stroke="#7cf6e4" stroke-width="6" stroke-dasharray="16 18"/>\n  <g transform="translate(430 230) rotate(-28)">\n    <rect x="-46" y="-16" width="92" height="36" rx="10" fill="#ff4d6d"/>\n    <rect x="28" y="-10" width="22" height="20" rx="4" fill="#f4f6fb"/>\n    <circle cx="-28" cy="22" r="10" fill="#111827"/>\n    <circle cx="24" cy="22" r="10" fill="#111827"/>\n    <circle cx="-28" cy="-20" r="10" fill="#111827"/>\n    <circle cx="24" cy="-20" r="10" fill="#111827"/>\n  </g>\n  <circle cx="690" cy="150" r="58" fill="#f3d27a" opacity=".9"/>\n  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="46" font-weight="700">SANTI KART</text>\n  <text x="50" y="116" fill="#f3d27a" font-family="monospace" font-size="18">RACING</text>\n</svg>' },
-  { name: 'Supra Meirro', file: 'supra-meirro.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="90" y="340" width="620" height="12" fill="#5eead4"/><rect x="300" y="270" width="70" height="70" fill="#ff9b6a"/><rect x="500" y="210" width="70" height="70" fill="#e8d48b"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">SUPRA MEIRRO</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ARCADE / RETRO</text></svg>' },
-  { name: 'Tango Slime Siege', file: 'tango-slime-siege.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">\n  <rect width="800" height="500" fill="#07140f"/>\n  <circle cx="160" cy="140" r="180" fill="#34d399" opacity=".12"/>\n  <rect x="90" y="250" width="46" height="150" rx="8" fill="#1f2937"/>\n  <rect x="250" y="210" width="46" height="190" rx="8" fill="#1f2937"/>\n  <rect x="410" y="240" width="46" height="160" rx="8" fill="#1f2937"/>\n  <rect x="560" y="180" width="46" height="220" rx="8" fill="#1f2937"/>\n  <circle cx="113" cy="236" r="28" fill="#a78bfa"/>\n  <circle cx="273" cy="196" r="28" fill="#7cf6e4"/>\n  <circle cx="433" cy="226" r="28" fill="#f3d27a"/>\n  <circle cx="583" cy="166" r="28" fill="#ff4d6d"/>\n  <ellipse cx="180" cy="390" rx="36" ry="24" fill="#4ade80"/>\n  <ellipse cx="340" cy="400" rx="44" ry="28" fill="#22c55e"/>\n  <ellipse cx="500" cy="386" rx="30" ry="20" fill="#86efac"/>\n  <ellipse cx="660" cy="404" rx="40" ry="26" fill="#16a34a"/>\n  <text x="48" y="78" fill="#f4f6fb" font-family="monospace" font-size="40" font-weight="700">TANGO SLIME SIEGE</text>\n  <text x="50" y="116" fill="#4ade80" font-family="monospace" font-size="18">TOWER DEFENSE</text>\n</svg>' },
-  { name: 'The 6 Warriors', file: 'the-6-warriors.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><g fill="#141821" stroke="#5eead4" stroke-width="4"><circle cx="180" cy="280" r="65"/><circle cx="310" cy="280" r="65"/><circle cx="440" cy="280" r="65"/><circle cx="570" cy="280" r="65"/></g><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">THE 6 WARRIORS</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / SURVIVAL</text></svg>' },
-  { name: 'Tomato Smash', file: 'tomato-smash.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="275" r="110" fill="#ff5f56"/><path d="M400 165l-20-55 55 30 35-30-5 65" fill="#5eead4"/><circle cx="365" cy="260" r="15" fill="#090b10"/><circle cx="435" cy="260" r="15" fill="#090b10"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">TOMATO SMASH</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ARCADE / CASUAL</text></svg>' },
-  { name: 'Vital Smash 4P', file: 'vital-smash-4p.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><rect x="55" y="170" width="130" height="130" rx="18" fill="#5eead4"/><rect x="215" y="170" width="130" height="130" rx="18" fill="#ff9b6a"/><rect x="375" y="170" width="130" height="130" rx="18" fill="#e8d48b"/><rect x="535" y="170" width="130" height="130" rx="18" fill="#8b93a7"/><text x="50" y="85" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">VITAL SMASH 4P</text><text x="52" y="125" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / MULTIPLAYER</text></svg>' },
-  { name: 'Vital Smash', file: 'vital-smash.svg', svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500"><rect width="800" height="500" fill="#090b10"/><circle cx="400" cy="280" r="120" fill="#5eead4"/><circle cx="350" cy="250" r="22" fill="#090b10"/><circle cx="450" cy="250" r="22" fill="#090b10"/><path d="M330 320Q400 370 470 320" fill="none" stroke="#090b10" stroke-width="14"/><text x="50" y="80" fill="#e8eaef" font-family="monospace" font-size="42" font-weight="700">VITAL SMASH</text><text x="52" y="120" fill="#8b93a7" font-family="monospace" font-size="18">ACTION / EDUCATION</text></svg>' },
-]
+});
 
 function GamePreviewsPage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-8">
       <header className="mb-8">
-        <h1 className="text-2xl font-bold">🎮 Game Previews — Assets SVG</h1>
+        <h1 className="text-2xl font-bold">Game previews — SVG assets</h1>
         <p className="text-sm text-muted-foreground">
-          Vista previa y código fuente de los {PREVIEWS.length} SVG de assets/game-previews.
+          Preview of the same SVG files used by the game cards ({GAMES.length} games).
         </p>
       </header>
       <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {PREVIEWS.map((p) => (
-          <article key={p.file} className="flex flex-col gap-3 rounded-xl border bg-card p-4">
-            <h2 className="text-sm font-semibold uppercase tracking-wide">{p.name}</h2>
-            <div
-              className="[&>svg]:block [&>svg]:h-auto [&>svg]:w-full [&>svg]:rounded-lg"
-              dangerouslySetInnerHTML={{ __html: p.svg }}
-            />
-            <details className="text-sm">
-              <summary className="cursor-pointer text-muted-foreground">
-                Ver código SVG ({p.file})
-              </summary>
-              <pre className="mt-2 max-h-64 overflow-auto whitespace-pre-wrap break-all rounded-lg border bg-muted p-3 text-xs">
-                {p.svg}
-              </pre>
-            </details>
+        {GAMES.map((game) => (
+          <article key={game.id} className="flex flex-col gap-3 rounded-xl border bg-card p-4">
+            <h2 className="text-sm font-semibold uppercase tracking-wide">{game.name.en}</h2>
+            <img src={gameArt(game.id)} alt={game.name.en} loading="lazy" width={800} height={500} className="aspect-[16/10] w-full rounded-lg object-cover" />
+            <a href={gameArt(game.id)} target="_blank" rel="noopener noreferrer" className="text-sm text-primary underline-offset-4 hover:underline">
+              Open SVG file
+            </a>
           </article>
         ))}
       </div>
     </main>
-  )
+  );
 }

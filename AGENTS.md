@@ -32,5 +32,7 @@ use the editor.
 ## Project rules
 - Site is a React rebuild of the FeliForge Base44 site (visuals) using the static beta code's content; no backend is needed. Why: it is a pure content/portfolio site.
 - Games, projects, skills and about/roadmap copy live in src/content/data.json (extracted from the beta code); UI strings for ES/PT/EN live in src/content/site.ts. Why: one place to add a game or edit text.
-- Game art is looked up by game id from src/assets/games/<id>.svg.asset.json. Why: adding a game only needs a data entry plus its art pointer.
+- Game artwork lives in public/assets/game-previews/<game-id>.svg and is served with root-relative URLs via gameArt() in src/content/site.ts. Do not point production UI to Lovable-only /__l5e/ URLs or rely on .asset.json manifests for public game art.
+- Keep game cards and the /game-previews route using the same gameArt() helper so previews cannot drift apart.
 - Language choice is stored in localStorage under "felipe-lang" and read in an effect. Why: matches the original site and avoids hydration mismatches.
+- Static files in public/ are served from the site root; reference them as /assets/... in application code.

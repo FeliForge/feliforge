@@ -8,10 +8,6 @@ const pix2 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/34
 const pix3 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/ba8ebb0422b084d263e8ad357f7ab8bd_pix-3.jpeg";
 const pix4 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/0477f1a41dd4e5a5df7deff273773e5a_pix-4.jpeg";
 
-const artModules = import.meta.glob<{ default: { url: string } }>("../assets/games/*.svg.asset.json", {
-  eager: true,
-});
-
 export type Lang = "es" | "pt" | "en";
 export type L10n = Record<Lang, string>;
 
@@ -72,7 +68,8 @@ export const PIX_OPTIONS = [
 ];
 
 export function gameArt(id: string): string {
-  return artModules[`../assets/games/${id}.svg.asset.json`]?.default.url ?? "";
+  // Public SVGs are served from Vite's public directory on every deployment.
+  return `/assets/game-previews/${encodeURIComponent(id)}.svg`;
 }
 
 export const featuredGame = (): Game => GAMES.find((g) => g.featured) ?? GAMES[0]!;
