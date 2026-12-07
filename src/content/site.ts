@@ -1,4 +1,8 @@
 import data from "./data.json";
+import brandMark from "../assets/feliforge-logo.jpg";
+import forgyNeutral from "../assets/forgy-neutral.png";
+import forgyThinking from "../assets/Mascote Forja Pensativa com Martelo F.png";
+import forgyLike from "../assets/forgy-like.png";
 const pix1 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/7dae881d09c1b5c885c729c4a7eb6ab8_pix-1.jpeg";
 const pix2 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/344de68b54f68fbf491a2c09af51a994_pix-2.jpeg";
 const pix3 = "https://media.base44.com/images/public/6b10866cba07e465e0cc283f/ba8ebb0422b084d263e8ad357f7ab8bd_pix-3.jpeg";
@@ -49,12 +53,12 @@ export const SKILLS = typed.SKILLS;
 export const STORY = typed.COPY;
 export const PIX_KEY = "018.249.148-06";
 
+// Vite fingerprints and bundles these files into each deployment.
 export const images = {
-  // Use stable files from /public/assets instead of generated asset manifests.
-  mark: "/assets/feliforge-logo.jpg",
-  forgyNeutral: "/assets/forgy-neutro.png",
-  forgyThinking: "/assets/forgy-thinking.png",
-  forgyLike: "/assets/forgy-like.png",
+  mark: brandMark,
+  forgyNeutral,
+  forgyThinking,
+  forgyLike,
 };
 
 export const PIX_OPTIONS = [
@@ -64,9 +68,18 @@ export const PIX_OPTIONS = [
   { label: "R$20", src: pix4 },
 ];
 
+// Bundle game SVGs with Vite instead of relying on manually typed public URLs.
+const bundledGameArt = import.meta.glob("../assets/games/*.svg", {
+  eager: true,
+  query: "?url",
+  import: "default",
+}) as Record<string, string>;
+
 export function gameArt(id: string): string {
-  // Public SVGs are served from Vite's public directory on every deployment.
-  return `/assets/game-previews/${encodeURIComponent(id)}.svg`;
+  return (
+    bundledGameArt[`../assets/games/${id}.svg`] ??
+    `/assets/game-previews/${encodeURIComponent(id)}.svg`
+  );
 }
 
 export const featuredGame = (): Game => GAMES.find((g) => g.featured) ?? GAMES[0]!;

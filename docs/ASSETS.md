@@ -1,26 +1,35 @@
 # Asset maintenance
 
-## Static public assets
+## Bundled application images
 
-Files under `public/` are copied to the deployment output and served from the domain root. Reference them with root-relative paths such as `/assets/feliforge-logo.jpg`.
+Brand and mascot images used by React live in `src/assets/` and must be
+imported from TypeScript. Vite then fingerprints each file and includes it in
+the client and server build outputs. Do not reference these images through
+manually typed `/assets/...` URLs or the old `.asset.json` manifests.
+
+Current brand assets:
+- `src/assets/feliforge-logo.jpg`
+- `src/assets/forgy-neutral.png`
+- `src/assets/Mascote Forja Pensativa com Martelo F.png`
+- `src/assets/forgy-like.png`
 
 ## Game SVGs
 
-- Canonical location: `public/assets/game-previews/`.
+- Canonical location: `src/assets/games/<game-id>.svg`.
 - Naming rule: `<game-id>.svg`.
 - The game ID is the `id` property in `src/content/data.json`.
-- Resolve URLs through `gameArt(id)` in `src/content/site.ts`.
-- Both `GameCard` and `/game-previews` use that helper.
-- Keep the SVG viewBox responsive (the existing catalog expects a landscape preview).
+- `gameArt(id)` in `src/content/site.ts` resolves the bundled URL through
+  Vite's `import.meta.glob`.
+- Both `GameCard` and the `/game-previews` route must use that same helper.
 
 When adding a game:
 1. Add its metadata to `GAMES` in `src/content/data.json`.
-2. Add `public/assets/game-previews/<id>.svg` using the exact same ID.
-3. Confirm the image loads in the home page, `/games` and `/game-previews`.
-4. Run `npm run lint`, `npm test` and `npm run build`.
+2. Add `src/assets/games/<id>.svg` using the exact same ID.
+3. Confirm images load on the home page, `/games`, and `/game-previews`.
+4. Run `npm run lint`, `npm test`, and `npm run build`.
 
-Do not use `/__l5e/assets-v1/...` links in production code. Those are environment-specific asset URLs and are not part of this repository's public static file structure.
+## Public directory
 
-## Mascot and brand images
-
-Brand and mascot files live in `public/assets/`. Their public URLs are recorded in the small JSON manifests under `src/assets/`; keep those URLs synchronized with the exact filenames in `public/assets/`.
+Files under `public/` remain available for static compatibility, but React
+components should prefer imported assets from `src/assets/`. Never use
+Lovable-only `/__l5e/...` URLs in production code.
