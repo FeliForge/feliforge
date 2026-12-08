@@ -63,7 +63,7 @@ export function Hero() {
           <div className="overflow-hidden rounded-3xl border border-border bg-background shadow-glow">
             <button
               type="button"
-              onClick={() => { window.location.href = "https://feliforge.netlify.app"; }}
+              onClick={() => { window.location.href = "https://forgyworld.netlify.app"; }}
               aria-label="Entrar al juego de Forgy"
               title="¡Haz clic para jugar con Forgy!"
               className="block w-full cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
@@ -262,14 +262,14 @@ export function Roadmap() {
 
 export function ProjectIndex() {
   const { lang, t } = useLang();
-  const [filter, setFilter] = useState<"all" | "game" | "site">("all");
+  const [filter, setFilter] = useState<"all" | "game">("all");
   const list = PROJECTS.filter((p) => filter === "all" || p.kind === filter);
   return (
     <Section id="proyectos">
       <SectionHead eyebrow={t.indexEyebrow} title={t.indexTitle} text={t.indexText} />
       <div className="flex items-center justify-between border-b border-border pb-6">
         <div className="flex gap-2">
-          {(["all", "game", "site"] as const).map((f) => (
+          {(["all", "game"] as const).map((f) => (
             <button
               key={f}
               type="button"
