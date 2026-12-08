@@ -51,7 +51,6 @@ export const GAMES = typed.GAMES;
 export const PROJECTS = typed.PROJECTS;
 export const SKILLS = typed.SKILLS;
 export const STORY = typed.COPY;
-export const PIX_KEY = "018.249.148-06";
 
 // Vite fingerprints and bundles these files into each deployment.
 export const images = {
@@ -134,9 +133,6 @@ export const UI = {
     approves: "Forgy aprueba esta decisión.",
     clean: "Cada aporte mantiene las páginas limpias: nada de banners.",
     amount: "Monto",
-    pixKey: "Clave PIX",
-    copyPix: "Copiar clave PIX",
-    copied: "¡Copiada!",
     footBlurb: "Juegos y sitios web hechos a mano, sin anuncios.",
     status: "Estado: en línea",
     navigate: "Navegar",
@@ -198,9 +194,6 @@ export const UI = {
     approves: "Forgy aprova esta decisão.",
     clean: "Cada apoio mantém as páginas limpas: nada de banners.",
     amount: "Valor",
-    pixKey: "Chave PIX",
-    copyPix: "Copiar chave PIX",
-    copied: "Copiada!",
     footBlurb: "Jogos e sites feitos à mão, sem anúncios.",
     status: "Status: online",
     navigate: "Navegar",
@@ -262,9 +255,6 @@ export const UI = {
     approves: "Forgy approves this decision.",
     clean: "Every contribution keeps the pages clean: no banners.",
     amount: "Amount",
-    pixKey: "PIX key",
-    copyPix: "Copy PIX key",
-    copied: "Copied!",
     footBlurb: "Handmade web games and sites, without ads.",
     status: "Status: online",
     navigate: "Navigate",
