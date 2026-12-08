@@ -141,45 +141,6 @@
   },
   {
    "kind": "game",
-   "url": "https://customclicker4u.netlify.app/",
-   "host": "netlify.app",
-   "tags": [
-    "HTML",
-    "JS",
-    "Idle"
-   ],
-   "name": {
-    "es": "Custom Clicker",
-    "pt": "Custom Clicker",
-    "en": "Custom Clicker"
-   },
-   "blurb": {
-    "es": "Clicker con empleados, producción pasiva y tienda de mejoras.",
-    "pt": "Clicker com funcionários, produção passiva e loja de melhorias.",
-    "en": "Clicker with staff, idle production and an upgrade shop."
-   }
-  },
-  {
-   "kind": "site",
-   "url": "https://2024tccchanel.my.canva.site/comite",
-   "host": "canva.site",
-   "tags": [
-    "Canva",
-    "Web"
-   ],
-   "name": {
-    "es": "Comitê Oficial",
-    "pt": "Comitê Oficial",
-    "en": "Official Committee"
-   },
-   "blurb": {
-    "es": "Sitio del comité escolar: información, identidad y anuncios.",
-    "pt": "Site do comitê escolar: informações, identidade e avisos.",
-    "en": "School committee site: info, identity and announcements."
-   }
-  },
-  {
-   "kind": "game",
    "url": "https://tomatosmash.netlify.app/",
    "host": "netlify.app",
    "tags": [
@@ -256,26 +217,6 @@
     "es": "Fútbol arcade caótico: vs IA, cooperativo local e ítems locos.",
     "pt": "Futebol arcade caótico: vs IA, cooperativo local e itens malucos.",
     "en": "Chaotic arcade football: vs AI, local co-op and wild items."
-   }
-  },
-  {
-   "kind": "game",
-   "url": "https://feliforge.github.io/NeonBossRush/",
-   "host": "github.io",
-   "tags": [
-    "Three.js",
-    "JS",
-    "3D"
-   ],
-   "name": {
-    "es": "Neon Boss Rush",
-    "pt": "Neon Boss Rush",
-    "en": "Neon Boss Rush"
-   },
-   "blurb": {
-    "es": "Boss rush 3D con Three.js: cinco jefes, cuatro héroes y power-ups.",
-    "pt": "Boss rush 3D com Three.js: cinco chefes, quatro heróis e power-ups.",
-    "en": "3D boss rush with Three.js: five bosses, four heroes, power-ups."
    }
   }
  ],
@@ -468,36 +409,6 @@
    ]
   },
   {
-   "id": "neon-boss-rush",
-   "name": {
-    "es": "Neon Boss Rush",
-    "pt": "Neon Boss Rush",
-    "en": "Neon Boss Rush"
-   },
-   "url": "https://feliforge.github.io/NeonBossRush/",
-   "genre": "Action",
-   "tags": [
-    "Action",
-    "Arcade",
-    "Boss"
-   ],
-   "description": {
-    "es": "Boss rush 3D con jefes caóticos, héroes y power-ups.",
-    "pt": "Boss rush 3D com chefes caóticos, heróis e power-ups.",
-    "en": "A 3D boss rush with chaotic bosses, heroes and power-ups."
-   },
-   "image": "assets/game-previews/neon-boss-rush.svg",
-   "difficulty": 4,
-   "date": "2026-09-14",
-   "updated": true,
-   "featured": false,
-   "keywords": "action, arcade, boss rush, neon, 3D",
-   "relatedTags": [
-    "Action",
-    "Arcade"
-   ]
-  },
-  {
    "id": "vital-smash-4p",
    "name": {
     "es": "Vital Smash 4P",
@@ -675,35 +586,6 @@
    "relatedTags": [
     "Casual",
     "Arcade"
-   ]
-  },
-  {
-   "id": "custom-clicker",
-   "name": {
-    "es": "Custom Clicker",
-    "pt": "Custom Clicker",
-    "en": "Custom Clicker"
-   },
-   "url": "https://customclicker4u.netlify.app/",
-   "genre": "Casual",
-   "tags": [
-    "Casual",
-    "Idle",
-    "Clicker"
-   ],
-   "description": {
-    "es": "Un clicker simple con producción y mejoras para seguir creciendo.",
-    "pt": "Um clicker simples com produção e melhorias para continuar crescendo.",
-    "en": "A simple clicker with production and upgrades to keep growing."
-   },
-   "image": "assets/game-previews/custom-clicker.svg",
-   "difficulty": 1,
-   "date": "2026-06-15",
-   "updated": false,
-   "featured": false,
-   "keywords": "idle, clicker, casual, incremental",
-   "relatedTags": [
-    "Casual"
    ]
   },
   {
