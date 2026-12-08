@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowDown, ArrowUpRight, Check, Copy, Hammer } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Hammer } from "lucide-react";
 import {
   GAMES,
-  PIX_KEY,
   PIX_OPTIONS,
   PROJECTS,
   SKILLS,
@@ -318,13 +317,7 @@ export function ProjectIndex() {
 export function Support() {
   const { t } = useLang();
   const [idx, setIdx] = useState(0);
-  const [copied, setCopied] = useState(false);
   const current = PIX_OPTIONS[idx] ?? PIX_OPTIONS[0]!;
-  const copy = async () => {
-    await navigator.clipboard.writeText(PIX_KEY);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
   return (
     <section id="apoyar" className="relative scroll-mt-20 overflow-hidden border-t border-border">
       <div className="grid-bg pointer-events-none absolute inset-0 opacity-60" />
@@ -363,20 +356,6 @@ export function Support() {
           </div>
           <div className="mt-5 flex justify-center rounded-2xl bg-qr p-4">
             <img src={current.src} alt={`QR PIX — ${current.label}`} width={220} height={220} loading="lazy" className="size-52" />
-          </div>
-          <div className="mt-5 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded-xl border border-border bg-background px-4 py-3">
-            <div className="min-w-0">
-              <p className="eyebrow">{t.pixKey}</p>
-              <p className="mt-1 truncate font-mono text-sm">{PIX_KEY}</p>
-            </div>
-            <button
-              type="button"
-              onClick={copy}
-              className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground hover:bg-primary/90"
-            >
-              {copied ? <Check className="size-4" /> : <Copy className="size-4" />}
-              {copied ? t.copied : t.copyPix}
-            </button>
           </div>
         </div>
       </div>
